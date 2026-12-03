@@ -126,22 +126,6 @@ Podés conocer otros proyectos, desarrollos y soluciones en mi portfolio persona
 
 ---
 
-## 📊 Estadísticas de GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EnzoGomez03&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EnzoGomez03&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más utilizados" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=EnzoGomez03&theme=tokyonight&hide_border=true" alt="Actividad de GitHub" />
-</p>
-
----
-
 ## 📫 Contacto
 
 <p align="center">
